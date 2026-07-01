@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1676508293 source:c:\users\thyag\desktop\linkedlist\main.c
+	<stdio.h>
+	<stdlib.h>
+	"linkedlist.h"
+
+1676508076 source:c:\users\thyag\desktop\linkedlist\linkedlist.c
+	"linkedlist.h"
+	<stdlib.h>
+
+1676507607 c:\users\thyag\desktop\linkedlist\linkedlist.h
+

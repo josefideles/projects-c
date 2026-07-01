@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1653091286 source:c:\users\thyag\desktop\queue\main.c
+	<stdio.h>
+	<stdlib.h>
+	"queue.h"
+
+1653092145 c:\users\thyag\desktop\queue\queue.h
+
+1653092140 source:c:\users\thyag\desktop\queue\queue.c
+	"queue.h"
+

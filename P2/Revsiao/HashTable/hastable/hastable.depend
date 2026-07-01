@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1654302234 source:c:\users\thyag\desktop\hastable\main.c
+	<stdio.h>
+	<stdlib.h>
+	"hashtable.h"
+
+1654301554 c:\users\thyag\desktop\hastable\hashtable.h
+
+1654302172 source:c:\users\thyag\desktop\hastable\hashtable.c
+	<stdio.h>
+	<stdlib.h>
+	"hashtable.h"
+

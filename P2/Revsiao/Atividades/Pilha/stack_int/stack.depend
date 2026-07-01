@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1677716439 source:c:\users\thyag\desktop\stack\stack.c
+	"stack.h"
+
+1677716534 c:\users\thyag\desktop\stack\stack.h
+
+1677716394 source:c:\users\thyag\desktop\stack\main.c
+	<stdio.h>
+	<stdlib.h>
+	"stack.h"
+

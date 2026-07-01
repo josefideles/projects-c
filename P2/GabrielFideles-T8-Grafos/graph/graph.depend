@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1654907024 source:c:\users\thyag\desktop\graph\main.c
+	<stdio.h>
+	<stdlib.h>
+	"graph.h"
+
+1654907480 c:\users\thyag\desktop\graph\graph.h
+
+1654906306 source:c:\users\thyag\desktop\graph\graph.c
+	<stdio.h>
+	<stdlib.h>
+	"graph.h"
+
